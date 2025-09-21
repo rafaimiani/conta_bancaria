@@ -1,0 +1,66 @@
+package conta_bancaria;
+
+import java.util.Scanner;
+
+public class Menu {
+
+	public static void main(String[] args) {
+		Scanner leia = new Scanner(System.in);
+		
+		
+		// Declarar as variaveis 
+		String nome;
+		int agencia;
+		int numero_conta;
+		int id;
+		int senha;
+		double saldo;
+		
+		//Entrada de dados 
+		
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$        BLUE BANK        $$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$   Seja bem vindo ao seu mundo blue     $$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		
+		System.out.print("Digite seu nome: ");
+		nome = leia.nextLine();
+		
+		System.out.print("Digite a sua agencia: ");
+		agencia = leia.nextInt();
+		
+		System.out.print("Digite o numero da conta: ");
+		numero_conta = leia.nextInt();
+		
+		System.out.print("Digite o seu CPF (Apernas números: ");
+		id = leia.nextInt();
+		
+		System.out.print("Digite sua senha de 6 digitos: ");
+		senha = leia.nextInt();
+		
+		saldo = 0.0; // saldo inicial zerado
+		
+		
+		
+		 System.out.println("\n=== DADOS DA CONTA ===");
+		
+		System.out.println("Conta: " + numero_conta);
+		System.out.println("CPF: " + id);
+		System.out.println("Digite sua senha de 6 digitos" + senha);
+		
+		
+		
+		
+		
+		// processamneto 
+		
+		
+		
+		
+		// Siada de dados 
+        leia.close();
+	}
+
+}

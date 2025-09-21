@@ -1,0 +1,18 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Pastas de compilação
+bin/
+target/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.swp
+*.DS_Store
+
+# IDEs
+.idea/
+*.iml

@@ -1,0 +1,47 @@
+package conta_bancaria;
+
+import java.util.Scanner;
+
+public class Menu {
+
+	public static void main(String[] args) {
+		Scanner leia = new Scanner(System.in);
+		
+		
+		// Declarar as variaveis 
+		String nome;
+		int agencia;
+		int numero_conta;
+		int id;
+		int senha;
+		double saldo;
+		
+		//Entrada de dados 
+		
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$        BLUE BANK        $$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$   Seja bem vindo ao seu mundo blue     $$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		
+		System.out.println("Nome: " + nome);
+		System.out.println("Agência: " + agencia);
+		System.out.println("Conta: " + numero_conta);
+		System.out.println("CPF: " + id);
+		System.out.println("Digite sua senha de 6 digitos" + senha);
+		
+		
+		
+		
+		
+		// processamneto 
+		
+		
+		
+		
+		// Siada de dados 
+        leia.close();
+	}
+
+}

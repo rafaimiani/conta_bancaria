@@ -1,0 +1,93 @@
+package conta_bancaria;
+
+import java.util.Scanner;
+
+public class Menu {
+
+	public static void main(String[] args) {
+		Scanner leia = new Scanner(System.in);
+		
+		
+		int opcaoMenuInicial;
+		String nome = "";
+		int agencia = 0;
+		int conta = 0;
+		int id = 0;
+		int senha= 0;
+		double saldo = 0.0;
+		
+		
+		//Entrada de dados 
+		
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$        BLUE BANK        $$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$   Seja bem vindo ao seu mundo blue     $$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		System.out.println("$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$");
+		
+		do {
+			 System.out.println("\n=== BLUE BANK ===");
+	            System.out.println("1 - Criar conta");
+	            System.out.println("2 - Já tenho conta");
+	            System.out.println("0 - Sair");
+	            System.out.print("Escolha uma opção: ");
+	            opcaoMenuInicial = leia.nextInt();
+	            
+	      switch (opcaoMenuInicial) {
+	      
+	      case 1:
+	    	  leia.nextLine();
+	    	  System.out.println("\n=== CRIAR CONTA ===");
+	    	  
+	    	  System.out.print("Digite seu nome: ");
+	    	  nome = leia.nextLine();
+	    	  
+	    	  System.out.print("Digite o numero da sua agencia: ");
+	    	  agencia = leia.nextInt();
+	    	  
+	    	  
+	    	  System.out.print("Digite a sua conta: ");
+	    	  conta = leia.nextInt();
+	    	  
+	    	  
+	    	  System.out.print("Digite o seu CPF ( apenas numeros): ");
+	    	  id = leia.nextInt();
+	    	  
+	    	  
+	    	  System.out.print("Senha de 6 digitos: ");
+	    	  senha = leia.nextInt();
+	    	  
+	    	  saldo = 0.0;
+	    	  
+	    	  
+	    	  System.out.println("\nConta criada com sucesso! ");
+	    	  System.out.println(" Bem vindo," + nome + "!");
+	    	  
+	    	  menu(leia, nome, agencia, conta, id, senha, saldo);
+              break;
+              
+	      case 2:
+              System.out.println("Função de login ainda não implementada.");
+              break;
+
+          case 0:
+              System.out.println("Encerrando sistema. Obrigado!");
+              break;
+
+          default:
+              System.out.println("Opção inválida, tente novamente.");
+      }
+
+  } while (opcaoMenuInicial != 0);
+
+  leia.close();
+}
+
+	private static void menuConta(Scanner leia, String nome, int agencia, int conta, int id, int senha, double saldo) {
+		// TODO Auto-generated method stub
+		
+	}
+	      }
+	      
+		
