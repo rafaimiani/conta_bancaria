@@ -12,6 +12,12 @@ public static final String AZUL = "\u001B[34m";
 public static final String MAGENTA = "\u001B[35m";
 public static final String CIANO = "\u001B[36m";
 public static final String BRANCO = "\u001B[37m";
+public static final String TEXT_RED = null;
+public static final int TEXT_YELLOW = 0;
+public static final int ANSI_BLACK_BACKGROUND = 0;
+public static final String TEXT_RED_BOLD = null;
+public static final String TEXT_WHITE = null;
+public static final String TEXT_WHITE_BOLD = null;
 
 public static void main(String[] args) {
     System.out.println(VERMELHO + "Texto em vermelho" + RESET);
